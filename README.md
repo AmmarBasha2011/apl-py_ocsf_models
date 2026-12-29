@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة py_ocsf_models للغة APL
 
 مكتبة py_ocsf_models للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py_ocsf_models`.
